@@ -9,7 +9,7 @@ A lightweight offline desktop application for classifying SMS and text messages 
 - **Instant Offline Classification**: Uses a pre-trained `TfidfVectorizer` (1–3 n-grams, 46,244 features) + balanced `LogisticRegression` classifier (`spam_model.pkl` & `vectorizer.pkl`).
 - **Simple Desktop GUI**: Clean Tkinter interface with Home, Check Spam, and History screens.
 - **Prediction History & Export**: Automatically logs checked messages with timestamps to `history.csv`, with options to refresh, clear, or export history as CSV.
-- **Reproducible Training Pipeline**: Includes [Training_model.ipynb](Training_model.ipynb) and dataset [Book1.xlsx](sms_data.xlsx) (11,551 labeled messages).
+- **Reproducible Training Pipeline**: Includes [Training_model.ipynb](Training_model.ipynb) and dataset [sms_data.xlsx](sms_data.xlsx) (11,551 labeled messages).
 
 ---
 
