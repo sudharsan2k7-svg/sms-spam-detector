@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build & distribution artifacts (upload .exe via GitHub Releases instead)
+build/
+dist/
+*.exe
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Runtime logs & personal prediction history
+history.csv
+*.log
+
+# Personal scratch / command notes
+pyinstaller --onefile --windowed ^.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

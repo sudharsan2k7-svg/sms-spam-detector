@@ -1,0 +1,6 @@
+# Core runtime dependencies for running app.py
+# Pinned scikit-learn version matches the serialized spam_model.pkl and vectorizer.pkl artifacts
+scikit-learn==1.7.2
+joblib==1.6.0
+numpy>=2.0.0
+scipy>=1.14.0
