@@ -9,13 +9,13 @@ A lightweight offline desktop application for classifying SMS and text messages 
 - **Instant Offline Classification**: Uses a pre-trained `TfidfVectorizer` (1–3 n-grams, 46,244 features) + balanced `LogisticRegression` classifier (`spam_model.pkl` & `vectorizer.pkl`).
 - **Simple Desktop GUI**: Clean Tkinter interface with Home, Check Spam, and History screens.
 - **Prediction History & Export**: Automatically logs checked messages with timestamps to `history.csv`, with options to refresh, clear, or export history as CSV.
-- **Reproducible Training Pipeline**: Includes [Training_model.ipynb](Training_model.ipynb) and dataset [Book1.xlsx](Book1.xlsx) (11,551 labeled messages).
+- **Reproducible Training Pipeline**: Includes [Training_model.ipynb](Training_model.ipynb) and dataset [Book1.xlsx](sms_data.xlsx) (11,551 labeled messages).
 
 ---
 
 ## Model Overview
 
-- **Dataset**: [Book1.xlsx](Book1.xlsx) — 11,551 rows (`9,670` Ham, `1,881` Spam; `6,816` unique messages).
+- **Dataset**: [sms_data.xlsx](sms_data.xlsx) — 11,551 rows (`9,670` Ham, `1,881` Spam; `6,816` unique messages).
 - **Vectorizer**: `TfidfVectorizer(stop_words="english", ngram_range=(1, 3), min_df=2)`
 - **Classifier**: `LogisticRegression(C=2.0, max_iter=1000, class_weight="balanced")`
 - **Performance**:
@@ -30,12 +30,12 @@ A lightweight offline desktop application for classifying SMS and text messages 
 ├── app.py                   # Tkinter desktop GUI application
 ├── app.spec                 # PyInstaller spec for building standalone Windows .exe
 ├── Training_model.ipynb     # Model training & evaluation notebook
-├── Book1.xlsx               # Training dataset (v1: label, v2: message)
+├── sms_data.xlsx            # Training dataset (v1: label, v2: message)
 ├── spam_model.pkl           # Pre-trained LogisticRegression model
 ├── vectorizer.pkl           # Pre-trained TfidfVectorizer
 ├── requirements.txt         # Runtime Python dependencies
 ├── requirements-dev.txt     # Training & PyInstaller build dependencies
-├── .gitignore               # Excludes build/, dist/, *.exe, and history.csv
+├── .gitignore               
 └── LICENSE                  # MIT License
 ```
 
@@ -45,7 +45,7 @@ A lightweight offline desktop application for classifying SMS and text messages 
 
 ### Option 1: Install Pre-Built Windows App (Recommended for End Users)
 
-1. Go to the repository's **Releases** page on GitHub and download the latest release `.zip` (e.g., `SMS-Spam-Detector-Windows.zip`).
+1. Go to the repository's **Releases** page on GitHub (`https://github.com/sudharsan2k7-svg/sms-spam-detector/releases`) and download `SMS-Spam-Detector-Windows-v1.0.0.zip`.
 2. Extract all files into a folder (for example, `C:\Apps\SMS-Spam-Detector\`).
 3. Ensure these three files are in the **same folder**:
    - `app.exe`
@@ -68,7 +68,7 @@ A lightweight offline desktop application for classifying SMS and text messages 
 #### Steps
 
 ```bash
-# 1. Clone the repository
+# 1. Clone the repository (or click "Code -> Download ZIP" on GitHub and extract it)
 git clone https://github.com/sudharsan2k7-svg/sms-spam-detector.git
 cd sms-spam-detector
 
